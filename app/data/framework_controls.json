@@ -1,0 +1,88 @@
+{
+  "NIST": [
+    {
+      "control_id": "IA-2",
+      "title": "Multi-factor authentication enforcement",
+      "description": "Multi-factor authentication must be enforced for privileged and remote access sessions.",
+      "keywords": ["multi-factor", "mfa", "remote access", "privileged"]
+    },
+    {
+      "control_id": "IA-5",
+      "title": "Password complexity and rotation",
+      "description": "Passwords must be complex, rotated regularly, and protected from reuse.",
+      "keywords": ["password", "complex", "rotation", "reuse", "credential"]
+    },
+    {
+      "control_id": "AU-6",
+      "title": "Audit log review",
+      "description": "Security teams must routinely review audit logs for anomalies and escalation.",
+      "keywords": ["audit", "log", "review", "monitor"]
+    },
+    {
+      "control_id": "CM-6",
+      "title": "Configuration baseline",
+      "description": "Hardened configuration baselines must be defined and deviations tracked.",
+      "keywords": ["configuration", "baseline", "harden", "deviation"]
+    }
+  ],
+  "ISO27001": [
+    {
+      "control_id": "A.9.2",
+      "title": "User access management",
+      "description": "Provisioning, review, and revocation of user access must follow policy.",
+      "keywords": ["access", "provision", "review", "revocation"]
+    },
+    {
+      "control_id": "A.12.6",
+      "title": "Technical vulnerability management",
+      "description": "Organizations must identify, assess, and remediate vulnerabilities promptly.",
+      "keywords": ["vulnerability", "patch", "remediate", "scan"]
+    },
+    {
+      "control_id": "A.16.1",
+      "title": "Incident response",
+      "description": "Security incidents require defined response, communication, and lessons learned.",
+      "keywords": ["incident", "response", "communication", "lessons"]
+    }
+  ],
+  "SOC2": [
+    {
+      "control_id": "CC6.1",
+      "title": "Access provisioning",
+      "description": "Logical access is provisioned and deprovisioned through formal approval flows.",
+      "keywords": ["access", "provision", "deprovision", "approval"]
+    },
+    {
+      "control_id": "CC7.2",
+      "title": "Change management",
+      "description": "System changes are tested, approved, and monitored for anomalies.",
+      "keywords": ["change", "deploy", "test", "monitor"]
+    },
+    {
+      "control_id": "CC8.1",
+      "title": "Incident detection",
+      "description": "Monitoring detects incidents and feeds into coordinated response.",
+      "keywords": ["monitor", "detect", "incident", "alert"]
+    }
+  ],
+  "CIS": [
+    {
+      "control_id": "CIS-4",
+      "title": "Secure configuration of enterprise assets and software",
+      "description": "Maintain secure configuration baselines for all devices and software.",
+      "keywords": ["secure configuration", "baseline", "harden"]
+    },
+    {
+      "control_id": "CIS-8",
+      "title": "Audit log management",
+      "description": "Collect, alert, and retain audit logs for critical systems.",
+      "keywords": ["audit", "log", "alert", "retain"]
+    },
+    {
+      "control_id": "CIS-16",
+      "title": "Application software security",
+      "description": "Manage application vulnerabilities throughout the SDLC.",
+      "keywords": ["application", "sdlc", "vulnerability", "code review"]
+    }
+  ]
+}
